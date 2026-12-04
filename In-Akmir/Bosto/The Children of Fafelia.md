@@ -1,0 +1,1 @@
+A group of [[dragonborn]] found in [[Bosto]], all of whom are descendents of the ancient silver dragon [[Fafelia]]. They have exceptional knowledge of [[In-Akmir]]'s northeast and incredibly well-kept secrets of the [[Everfrost]]. 
