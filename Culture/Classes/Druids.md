@@ -1,0 +1,1 @@
+Druids are typically respected, but not revered, around most of [[Ikaapat]]. Most are not particularly powerful, only going as far as accelerating the growth of plants. For that reason, it's not atypical for druids to be hired by large farming companies for their blessings, especially in [[In-Akmir]] where a lack of trees essentially means a death sentence for the lower class.

@@ -1,5 +1,7 @@
 This page is about Everfrost itself. For its detailed effects, see [[Everfrost (Effects)]]
 
+Stages are according to the outline given by [[Everfrost Accumulation]], unless staved by sufficient nonmagical heat.
+
 The Everfrost is a magical cold found mostly in [[In-Akmir]], though it is not exclusive to the area. This cold is staved by ordinary methods, but magical methods of warming typically have no effect. As a result, the [[Lumber Industry]] is quite successful in regions that this cold resides in.
 
 Everfrost accumulates in 5 stages:

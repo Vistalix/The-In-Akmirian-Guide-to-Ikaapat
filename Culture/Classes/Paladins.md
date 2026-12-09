@@ -1,0 +1,1 @@
+Paladins, typically of the [[Original Order]], are viewed mostly in alignment with the deity they follow. Due to religion's heavy influence in [[Ikaapat]], many paladins also act as enforcers of local laws. 
